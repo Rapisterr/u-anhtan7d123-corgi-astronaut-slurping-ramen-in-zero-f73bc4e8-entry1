@@ -1,12 +1,12 @@
 # Zero-G Ramen, Served Through the Snack Port
 
-[![make.fun](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8.svg)](https://make.fun)
-[![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/Rapisterr/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8-entry1/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/Rapisterr/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8-entry1/reward.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
+[![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/Rapisterr/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8-entry1/rank.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
+[![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/Rapisterr/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8-entry1/reward.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
 
 Entry for the make.fun bounty **Corgi Astronaut Slurping Ramen in Zero
 Gravity** (`u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8`)
-on [make.fun](https://make.fun).
+on [make.fun](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8).
 
 `main.py` is a pure-stdlib procedural illustration: a small scanline
 rasterizer draws a cheerful corgi in a tiny astronaut suit floating beside
